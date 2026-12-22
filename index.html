@@ -60,7 +60,7 @@ canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
 (()=> {
 const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
 ctx.imageSmoothingEnabled=false;
-const W=28,H=16,C=9,ink='#26351e',lcd='#9aaa72',mid='#53643c';
+const W=28,H=16,C=8,ink='#26351e',lcd='#9aaa72',mid='#53643c';
 let snake,dir,next,food,score,best=Number(localStorage.getItem('nokiaSnakeBest')||0),speed,timer,running=false,over=false,started=false,mode='menu',last=0;
 const el=id=>document.getElementById(id);
 function text(t,x,y,size=9,align='left'){ctx.fillStyle=ink;ctx.font='bold '+size+'px monospace';ctx.textAlign=align;ctx.fillText(t,x,y)}
